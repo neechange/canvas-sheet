@@ -1,0 +1,10 @@
+{
+  "name": "canvas-sheet",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Canvas 渲染的网页电子表格：虚拟滚动、原生触摸惯性与选区手柄",
+  "scripts": {
+    "build": "esbuild src/main.jsx --bundle --format=esm --target=es2020 --outfile=dist/app.js --jsx=transform --jsx-factory=h --jsx-fragment=Fragment --alias:preact=./vendor/preact.module.js",
+    "watch": "npm run build -- --watch"
+  }
+}
