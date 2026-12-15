@@ -1,9 +1,15 @@
-# Canvas Sheet
+# Canvas Sheet — Android Excel
 
-Canvas 渲染的网页电子表格。表格区域用 canvas 绘制可视单元格，滚动交给浏览器
-原生滚动容器，保留桌面端滚动条和触屏惯性；界面（菜单、工具栏、标签）仍是
-**Preact 11 + JSX**，由 esbuild 打包。表格内核、公式引擎、Excel 风格对象模型
-沿用 Web Excel，xlsx 样式读写用 **ExcelJS**。
+Canvas Sheet 是一个 **Android Excel 表格应用**，支持直接打开、**预览和编辑**
+`.xlsx` / `.xls` / `.csv` 文件：查看和修改单元格内容与公式、调整格式、合并单元格、
+冻结窗格、切换工作表、查找替换、撤销重做，也可以另存为新的 xlsx 文件。
+
+**Android APK 下载**：[Releases](https://github.com/neechange/canvas-sheet/releases/latest)
+
+底层是 Canvas 渲染的网页电子表格，并附带轻量 Android WebView 壳层。表格区域用
+canvas 绘制可视单元格，滚动交给浏览器原生滚动容器，保留桌面端滚动条和触屏惯性；
+界面（菜单、工具栏、标签）仍是 **Preact 11 + JSX**，由 esbuild 打包。表格内核、
+公式引擎、Excel 风格对象模型沿用 Web Excel，xlsx 样式读写用 **ExcelJS**。
 
 相比逐单元格 DOM 版本：同样窗口下 DOM 节点从约 500 个降到 9 个，
 滚动时单帧刷新耗时从约 19ms 降到约 2ms（本机无头 Chrome 实测，见“性能”）。
